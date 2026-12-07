@@ -38,9 +38,12 @@
   <li>👋 Hi, I'm <b>Gowtham R</b>, a final-year <b>B.E. (AI &amp; ML)</b> student at <b>BMS College of Engineering</b>, Bengaluru</li>
   <li>⚙️ I build <b>reliable, scalable, asynchronous backend systems</b> and AI-powered applications</li>
   <li>🧰 Working with <b>Java, Python, FastAPI, Flask, React, PostgreSQL, Redis, Celery and Docker</b></li>
-  <li>🤖 Experience with <b>LLMs and AI workflow automation</b> (OpenAI, LLaMA)</li>
-  <li>📚 Strengthening <b>DSA, OOP, DBMS and system design</b> every day</li>
+  <li>🌱 Currently learning: <b>DSA, system design and advanced backend patterns</b></li>
+  <li>🔭 Working on: <b>backend and AI-powered projects</b> (see below)</li>
+  <li>🤝 Open to collaborate on <b>open-source, backend and AI/ML projects</b></li>
   <li>🎯 Seeking a <b>backend, full-stack or AI/ML software engineer</b> role or internship</li>
+  <li>📫 Reach me at <a href="mailto:gowthammysonrgr@gmail.com">gowthammysonrgr@gmail.com</a></li>
+  <li>⚡ Fun fact: cricket is my favourite break from code 🏏</li>
 </ul>
 </td>
 </tr>
@@ -209,9 +212,9 @@ BMS College of Engineering, Bengaluru · 2023 – 2027 · <b>CGPA 8.2</b>
 
 <br/><br/>
 
-<h2 align="center">🏏 When I'm Not Coding</h2>
+<h2 align="center">🏙️ 3D Contribution View</h2>
 
-<img src="./cricket.svg" alt="Cricket animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/Gowtham5611/Gowtham5611/main/profile-3d-contrib/profile-night-view.svg" alt="3D contributions" width="100%"/>
 
 <br/><br/>
 
@@ -230,9 +233,9 @@ BMS College of Engineering, Bengaluru · 2023 – 2027 · <b>CGPA 8.2</b>
 
 <br/><br/>
 
-<h2 align="center">🏙️ 3D Contribution View</h2>
+<h2 align="center">🏏 When I'm Not Coding</h2>
 
-<img src="https://raw.githubusercontent.com/Gowtham5611/Gowtham5611/main/profile-3d-contrib/profile-night-view.svg" alt="3D contributions" width="100%"/>
+<img src="./cricket.svg" alt="Cricket animation" width="100%"/>
 
 <br/><br/>
 
