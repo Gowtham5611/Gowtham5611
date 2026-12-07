@@ -1,55 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 260" width="900" height="260">
   <title>Gowtham R</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#000000"/>
-      <stop offset="0.55" stop-color="#06210f"/>
-      <stop offset="1" stop-color="#0a3d1f"/>
+      <stop offset="0" stop-color="#010805"/>
+      <stop offset="0.6" stop-color="#04150b"/>
+      <stop offset="1" stop-color="#0b1026"/>
     </linearGradient>
-    <linearGradient id="nm" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.5" stop-color="#00ff41"/>
-      <stop offset="1" stop-color="#67e8f9"/>
-      <animateTransform attributeName="gradientTransform" type="translate"
-        values="-0.6 0;0.6 0;-0.6 0" dur="6s" repeatCount="indefinite"/>
+
+    <linearGradient id="nm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff41">
+        <animate attributeName="stop-color" values="#00ff41;#00e5ff;#ff2bd6;#facc15;#00ff41" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#00e5ff">
+        <animate attributeName="stop-color" values="#00e5ff;#ff2bd6;#facc15;#00ff41;#00e5ff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#ff2bd6">
+        <animate attributeName="stop-color" values="#ff2bd6;#facc15;#00ff41;#00e5ff;#ff2bd6" dur="8s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
+
     <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+
+    <clipPath id="frame"><rect width="900" height="260" rx="14"/></clipPath>
+
+    <clipPath id="clipName">
+      <rect x="200" y="40" height="100" width="0">
+        <animate attributeName="width" values="0;520;520;520" keyTimes="0;0.15;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clipSub">
+      <rect x="240" y="140" height="40" width="0">
+        <animate attributeName="width" values="0;0;425;425;425" keyTimes="0;0.16;0.30;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clipTick"><rect x="20" y="218" width="860" height="26"/></clipPath>
+
+    <!-- falling code columns -->
+    <g id="colA" font-family="Courier New, Consolas, monospace" font-size="14">
+      <text x="0" y="0"><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">{</tspan><tspan x="0" dy="16">}</tspan><tspan x="0" dy="16">&lt;</tspan><tspan x="0" dy="16">&gt;</tspan><tspan x="0" dy="16">/</tspan><tspan x="0" dy="16">;</tspan></text>
+    </g>
+    <g id="colB" font-family="Courier New, Consolas, monospace" font-size="14">
+      <text x="0" y="0"><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">$</tspan><tspan x="0" dy="16">#</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">=</tspan><tspan x="0" dy="16">+</tspan><tspan x="0" dy="16">*</tspan><tspan x="0" dy="16">0</tspan></text>
+    </g>
   </defs>
 
-  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="260" fill="url(#bg)"/>
 
-  <!-- drifting particles -->
-  <g fill="#00ff41" opacity="0.5">
-    <circle cx="80" cy="190" r="2"><animate attributeName="cy" values="200;20;200" dur="9s" repeatCount="indefinite"/></circle>
-    <circle cx="240" cy="30" r="1.5"><animate attributeName="cy" values="20;200;20" dur="11s" repeatCount="indefinite"/></circle>
-    <circle cx="450" cy="195" r="2"><animate attributeName="cy" values="200;15;200" dur="13s" repeatCount="indefinite"/></circle>
-    <circle cx="660" cy="25" r="1.5"><animate attributeName="cy" values="20;205;20" dur="10s" repeatCount="indefinite"/></circle>
-    <circle cx="820" cy="185" r="2"><animate attributeName="cy" values="200;25;200" dur="12s" repeatCount="indefinite"/></circle>
+    <!-- matrix rain -->
+    <g opacity="0.28">
+      <use href="#colA" xlink:href="#colA" x="35"  fill="#00ff41"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="6s" begin="-1s" repeatCount="indefinite"/></use>
+      <use href="#colB" xlink:href="#colB" x="105" fill="#00e5ff"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="8s" begin="-4s" repeatCount="indefinite"/></use>
+      <use href="#colA" xlink:href="#colA" x="175" fill="#ff2bd6"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="7s" begin="-2s" repeatCount="indefinite"/></use>
+      <use href="#colB" xlink:href="#colB" x="245" fill="#00ff41"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="9s" begin="-6s" repeatCount="indefinite"/></use>
+      <use href="#colA" xlink:href="#colA" x="315" fill="#facc15"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="6.5s" begin="-3s" repeatCount="indefinite"/></use>
+      <use href="#colB" xlink:href="#colB" x="385" fill="#00e5ff"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="7.5s" begin="-5s" repeatCount="indefinite"/></use>
+      <use href="#colA" xlink:href="#colA" x="515" fill="#00ff41"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="8.5s" begin="-1.5s" repeatCount="indefinite"/></use>
+      <use href="#colB" xlink:href="#colB" x="585" fill="#ff2bd6"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="6s" begin="-4.5s" repeatCount="indefinite"/></use>
+      <use href="#colA" xlink:href="#colA" x="655" fill="#00e5ff"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="9.5s" begin="-7s" repeatCount="indefinite"/></use>
+      <use href="#colB" xlink:href="#colB" x="725" fill="#facc15"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="7s" begin="-2.5s" repeatCount="indefinite"/></use>
+      <use href="#colA" xlink:href="#colA" x="795" fill="#00ff41"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="8s" begin="-5.5s" repeatCount="indefinite"/></use>
+      <use href="#colB" xlink:href="#colB" x="865" fill="#ff2bd6"><animateTransform attributeName="transform" type="translate" values="0 -140;0 270" dur="6.8s" begin="-0.5s" repeatCount="indefinite"/></use>
+    </g>
+
+    <!-- scan beam -->
+    <rect x="0" y="0" width="900" height="3" fill="#00ff41" opacity="0.18">
+      <animate attributeName="y" values="0;258" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- HUD -->
+    <text x="34" y="34" font-family="Courier New, Consolas, monospace" font-size="13" fill="#00ff41" letter-spacing="2">[ SYSTEM ONLINE ]
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+    </text>
+    <circle cx="190" cy="30" r="4" fill="#00ff41">
+      <animate attributeName="r" values="3;6;3" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="866" y="34" text-anchor="end" font-family="Courier New, Consolas, monospace" font-size="13" fill="#00e5ff" letter-spacing="2">ACCESS GRANTED //
+      <animate attributeName="fill" values="#00e5ff;#ff2bd6;#facc15;#00e5ff" dur="6s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- corner brackets -->
+    <g fill="none" stroke="#00e5ff" stroke-width="2" stroke-linecap="round">
+      <path d="M14 46 V14 H46"/>
+      <path d="M886 46 V14 H854"/>
+      <path d="M14 214 V246 H46"/>
+      <path d="M886 214 V246 H854"/>
+      <animate attributeName="stroke" values="#00e5ff;#ff2bd6;#00ff41;#00e5ff" dur="6s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- glitch copies -->
+    <text x="450" y="118" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="70" font-weight="bold" letter-spacing="10" fill="#ff0055" opacity="0">GOWTHAM R
+      <animate attributeName="x" values="450;450;458;442;450;450" keyTimes="0;0.55;0.56;0.58;0.60;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.8;0.8;0;0" keyTimes="0;0.55;0.56;0.58;0.60;1" dur="10s" repeatCount="indefinite"/>
+    </text>
+    <text x="450" y="118" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="70" font-weight="bold" letter-spacing="10" fill="#00e5ff" opacity="0">GOWTHAM R
+      <animate attributeName="x" values="450;450;442;458;450;450" keyTimes="0;0.55;0.56;0.58;0.60;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.8;0.8;0;0" keyTimes="0;0.55;0.56;0.58;0.60;1" dur="10s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- name -->
+    <text x="450" y="118" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="70" font-weight="bold" letter-spacing="10" fill="url(#nm)" filter="url(#glow)" clip-path="url(#clipName)">GOWTHAM R</text>
+
+    <!-- subtitle -->
+    <text x="450" y="166" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="18" letter-spacing="3" fill="#86efac" clip-path="url(#clipSub)">Final-year B.E IN AIML @ BMSCE</text>
+    <rect x="243" y="150" width="10" height="20" fill="#00ff41">
+      <animate attributeName="x" values="243;243;660;660;660" keyTimes="0;0.16;0.30;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- skills ticker -->
+    <line x1="20" y1="212" x2="880" y2="212" stroke="#00ff41" stroke-opacity="0.4" stroke-dasharray="4 6"/>
+    <g clip-path="url(#clipTick)">
+      <text x="0" y="237" font-family="Courier New, Consolas, monospace" font-size="14" font-weight="bold">
+        <tspan fill="#facc15">JAVA</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#38bdf8">PYTHON</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#00ff41">FASTAPI</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#00e5ff">REACT</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#a78bfa">POSTGRESQL</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#ff5a5f">REDIS</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#38bdf8">DOCKER</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#86efac">CELERY</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#ff2bd6">OPENAI</tspan><tspan fill="#6b7280">  //  </tspan>
+        <tspan fill="#facc15">FLASK</tspan>
+        <animateTransform attributeName="transform" type="translate" values="900 0;-1000 0" dur="20s" repeatCount="indefinite"/>
+      </text>
+    </g>
   </g>
-
-  <!-- name -->
-  <text x="450" y="108" text-anchor="middle"
-        font-family="'Segoe UI Light','Segoe UI','Helvetica Neue',Arial,sans-serif"
-        font-size="68" font-weight="200" letter-spacing="16"
-        fill="url(#nm)" stroke="#00ff41" stroke-width="0.6" filter="url(#glow)" opacity="0">
-    GOWTHAM R
-    <animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/>
-  </text>
-
-  <!-- line that draws outward -->
-  <line x1="450" y1="134" x2="450" y2="134" stroke="#00ff41" stroke-width="1.5" stroke-linecap="round" opacity="0.8">
-    <animate attributeName="x1" values="450;190" dur="1.4s" begin="0.5s" fill="freeze"/>
-    <animate attributeName="x2" values="450;710" dur="1.4s" begin="0.5s" fill="freeze"/>
-  </line>
-
-  <!-- subtitle -->
-  <text x="450" y="170" text-anchor="middle"
-        font-family="'Segoe UI Light','Segoe UI','Helvetica Neue',Arial,sans-serif"
-        font-size="15" font-weight="300" letter-spacing="7" fill="#86efac" opacity="0">
-    Final-year B.E. AIML @ BMSCE
-    <animate attributeName="opacity" values="0;1" dur="1.2s" begin="1s" fill="freeze"/>
-  </text>
 </svg>
