@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <title>Gowtham R</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.55" stop-color="#06210f"/>
+      <stop offset="1" stop-color="#0a3d1f"/>
+    </linearGradient>
+    <linearGradient id="nm" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#00ff41"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-0.6 0;0.6 0;-0.6 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+
+  <!-- drifting particles -->
+  <g fill="#00ff41" opacity="0.5">
+    <circle cx="80" cy="190" r="2"><animate attributeName="cy" values="200;20;200" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="240" cy="30" r="1.5"><animate attributeName="cy" values="20;200;20" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="195" r="2"><animate attributeName="cy" values="200;15;200" dur="13s" repeatCount="indefinite"/></circle>
+    <circle cx="660" cy="25" r="1.5"><animate attributeName="cy" values="20;205;20" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="185" r="2"><animate attributeName="cy" values="200;25;200" dur="12s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- name -->
+  <text x="450" y="108" text-anchor="middle"
+        font-family="'Segoe UI Light','Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="68" font-weight="200" letter-spacing="16"
+        fill="url(#nm)" stroke="#00ff41" stroke-width="0.6" filter="url(#glow)" opacity="0">
+    GOWTHAM R
+    <animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/>
+  </text>
+
+  <!-- line that draws outward -->
+  <line x1="450" y1="134" x2="450" y2="134" stroke="#00ff41" stroke-width="1.5" stroke-linecap="round" opacity="0.8">
+    <animate attributeName="x1" values="450;190" dur="1.4s" begin="0.5s" fill="freeze"/>
+    <animate attributeName="x2" values="450;710" dur="1.4s" begin="0.5s" fill="freeze"/>
+  </line>
+
+  <!-- subtitle -->
+  <text x="450" y="170" text-anchor="middle"
+        font-family="'Segoe UI Light','Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="15" font-weight="300" letter-spacing="7" fill="#86efac" opacity="0">
+    SOFTWARE ENGINEER  ·  BACKEND  ·  AI / ML
+    <animate attributeName="opacity" values="0;1" dur="1.2s" begin="1s" fill="freeze"/>
+  </text>
+</svg>
