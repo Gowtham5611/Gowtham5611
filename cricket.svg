@@ -1,67 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
   <title>Cricket animation</title>
-  <rect width="800" height="220" rx="12" fill="#0d1117"/>
-  <rect y="170" width="800" height="50" fill="#14532d"/>
-  <rect x="60" y="176" width="680" height="14" rx="3" fill="#a16207" opacity="0.7"/>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020617"/><stop offset="1" stop-color="#0f2a3d"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15803d"/><stop offset="1" stop-color="#052e16"/>
+    </linearGradient>
+    <pattern id="crowd" width="22" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="8" r="4" fill="#f472b6"/>
+      <circle cx="17" cy="18" r="4" fill="#38bdf8"/>
+      <circle cx="17" cy="6" r="3" fill="#facc15"/>
+      <circle cx="5" cy="20" r="3" fill="#a3e635"/>
+      <animateTransform attributeName="patternTransform" type="translate" values="0 0;0 -3;0 0" dur="0.7s" repeatCount="indefinite"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="260" rx="12" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#fff">
+    <circle cx="120" cy="30" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="55" r="1.5"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="25" r="1.5"><animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="60" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- floodlights -->
+  <g stroke="#475569" stroke-width="4">
+    <line x1="40" y1="25" x2="40" y2="115"/><line x1="860" y1="25" x2="860" y2="115"/>
+  </g>
+  <circle cx="40" cy="22" r="10" fill="#fef9c3"><animate attributeName="r" values="10;14;10" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="860" cy="22" r="10" fill="#fef9c3"><animate attributeName="r" values="14;10;14" dur="2s" repeatCount="indefinite"/></circle>
+
+  <!-- stands + crowd -->
+  <rect y="112" width="900" height="70" fill="#111827"/>
+  <rect y="118" width="900" height="60" fill="url(#crowd)" opacity="0.85"/>
+  <g fill="#fff">
+    <circle cx="200" cy="135" r="3" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="128" r="3" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="142" r="3" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="132" r="3" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- ground + pitch -->
+  <rect y="180" width="900" height="80" fill="url(#grass)"/>
+  <rect x="90" y="205" width="720" height="16" rx="4" fill="#a16207" opacity="0.65"/>
 
   <!-- stumps -->
   <g stroke="#e5e7eb" stroke-width="3" stroke-linecap="round">
-    <line x1="700" y1="140" x2="700" y2="182"/>
-    <line x1="708" y1="140" x2="708" y2="182"/>
-    <line x1="716" y1="140" x2="716" y2="182"/>
+    <line x1="740" y1="175" x2="740" y2="217"/><line x1="748" y1="175" x2="748" y2="217"/><line x1="756" y1="175" x2="756" y2="217"/>
   </g>
-  <line x1="700" y1="138" x2="708" y2="138" stroke="#facc15" stroke-width="3"/>
-  <line x1="708" y1="138" x2="716" y2="138" stroke="#facc15" stroke-width="3"/>
+  <line x1="740" y1="173" x2="748" y2="173" stroke="#facc15" stroke-width="3"/>
+  <line x1="748" y1="173" x2="756" y2="173" stroke="#facc15" stroke-width="3"/>
 
   <!-- bowler -->
   <g stroke="#38bdf8" stroke-width="4" stroke-linecap="round" fill="none">
-    <circle cx="100" cy="82" r="9" fill="#38bdf8"/>
-    <line x1="100" y1="92" x2="100" y2="140"/>
-    <line x1="100" y1="140" x2="88" y2="180"/>
-    <line x1="100" y1="140" x2="114" y2="180"/>
+    <circle cx="140" cy="115" r="9" fill="#38bdf8"/>
+    <line x1="140" y1="125" x2="140" y2="175"/>
+    <line x1="140" y1="175" x2="126" y2="215"/>
+    <line x1="140" y1="175" x2="154" y2="215"/>
     <g>
-      <line x1="100" y1="102" x2="100" y2="70"/>
+      <line x1="140" y1="135" x2="140" y2="103"/>
       <animateTransform attributeName="transform" type="rotate"
-        values="0 100 102;0 100 102;-360 100 102;-360 100 102"
-        keyTimes="0;0.05;0.15;1" dur="7s" repeatCount="indefinite"/>
+        values="0 140 135;0 140 135;-360 140 135;-360 140 135" keyTimes="0;0.05;0.15;1" dur="8s" repeatCount="indefinite"/>
     </g>
   </g>
 
   <!-- batter -->
   <g stroke="#f472b6" stroke-width="4" stroke-linecap="round" fill="none">
-    <circle cx="655" cy="95" r="9" fill="#f472b6"/>
-    <line x1="655" y1="105" x2="655" y2="150"/>
-    <line x1="655" y1="150" x2="643" y2="180"/>
-    <line x1="655" y1="150" x2="667" y2="180"/>
-    <line x1="655" y1="118" x2="645" y2="128"/>
-    <!-- bat -->
+    <circle cx="700" cy="125" r="10" fill="#f472b6"/>
+    <line x1="700" y1="135" x2="700" y2="185"/>
+    <line x1="700" y1="185" x2="688" y2="215"/>
+    <line x1="700" y1="185" x2="712" y2="215"/>
+    <line x1="700" y1="150" x2="692" y2="160"/>
     <g>
-      <line x1="645" y1="128" x2="622" y2="168" stroke="#d97706" stroke-width="7"/>
+      <line x1="692" y1="160" x2="668" y2="205" stroke="#d97706" stroke-width="8"/>
       <animateTransform attributeName="transform" type="rotate"
-        values="20 645 128;20 645 128;-80 645 128;-80 645 128;20 645 128;20 645 128"
-        keyTimes="0;0.34;0.42;0.65;0.75;1" dur="7s" repeatCount="indefinite"/>
+        values="20 692 160;20 692 160;-85 692 160;-85 692 160;20 692 160;20 692 160"
+        keyTimes="0;0.34;0.42;0.65;0.75;1" dur="8s" repeatCount="indefinite"/>
     </g>
   </g>
 
-  <!-- ball -->
-  <circle r="6" fill="#ef4444" stroke="#fecaca" stroke-width="1">
-    <animate attributeName="cx" values="110;110;400;640;780;780"
-      keyTimes="0;0.15;0.3;0.42;0.58;1" dur="7s" repeatCount="indefinite"/>
-    <animate attributeName="cy" values="110;110;168;140;10;10"
-      keyTimes="0;0.15;0.3;0.42;0.58;1" dur="7s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.15;0.58"
-      calcMode="discrete" dur="7s" repeatCount="indefinite"/>
+  <!-- ball trail -->
+  <circle r="4" fill="#fca5a5" opacity="0">
+    <animate attributeName="cx" values="150;150;450;690;870;870" keyTimes="0;0.15;0.3;0.42;0.6;1" dur="8s" begin="0.2s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="140;140;205;175;20;20" keyTimes="0;0.15;0.3;0.42;0.6;1" dur="8s" begin="0.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0" keyTimes="0;0.15;0.6" calcMode="discrete" dur="8s" begin="0.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="#f87171" opacity="0">
+    <animate attributeName="cx" values="150;150;450;690;870;870" keyTimes="0;0.15;0.3;0.42;0.6;1" dur="8s" begin="0.1s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="140;140;205;175;20;20" keyTimes="0;0.15;0.3;0.42;0.6;1" dur="8s" begin="0.1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.6;0" keyTimes="0;0.15;0.6" calcMode="discrete" dur="8s" begin="0.1s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- SIX! -->
-  <text x="520" y="70" font-family="Verdana, sans-serif" font-size="44" font-weight="bold"
-        fill="#f59e0b" opacity="0">
+  <!-- ball -->
+  <circle r="7" fill="#ef4444" stroke="#fecaca" stroke-width="1" opacity="0">
+    <animate attributeName="cx" values="150;150;450;690;870;870" keyTimes="0;0.15;0.3;0.42;0.6;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="140;140;205;175;20;20" keyTimes="0;0.15;0.3;0.42;0.6;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.15;0.6" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- hit burst -->
+  <circle cx="690" cy="175" r="0" fill="none" stroke="#facc15" stroke-width="3">
+    <animate attributeName="r" values="0;0;30;0" keyTimes="0;0.42;0.5;0.56" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- SIX -->
+  <text x="450" y="100" text-anchor="middle" font-family="Verdana, sans-serif" font-weight="bold" fill="#f59e0b" font-size="0">
     SIX!
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.56;0.82;0.88"
-      dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="font-size" values="0;0;64;52;52;0" keyTimes="0;0.5;0.56;0.6;0.84;0.9" dur="8s" repeatCount="indefinite"/>
   </text>
 
-  <text x="20" y="30" font-family="Verdana, sans-serif" font-size="14" fill="#9ca3af">
-    Code. Debug. Repeat. And watch the boundary.
+  <!-- scoreboard -->
+  <rect x="690" y="12" width="200" height="48" rx="8" fill="#0b1120" stroke="#00ff41" stroke-width="1.5"/>
+  <text x="790" y="42" text-anchor="middle" font-family="Courier New, monospace" font-size="20" font-weight="bold" fill="#00ff41">SCORE 94/3
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.56;0.95" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
   </text>
+  <text x="790" y="42" text-anchor="middle" font-family="Courier New, monospace" font-size="20" font-weight="bold" fill="#facc15" opacity="0">SCORE 100/3
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.56;0.95" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="450" y="248" text-anchor="middle" font-family="Courier New, monospace" font-size="14" fill="#86efac">Code. Debug. Repeat. Hit it out of the park.</text>
 </svg>
