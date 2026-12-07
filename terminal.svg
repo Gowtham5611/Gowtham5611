@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340">
+  <title>Terminal intro</title>
+  <style>
+    text { font-family: 'Courier New', Consolas, monospace; }
+    .p { fill: #00ff41; }
+    .c { fill: #e5e7eb; }
+    .o { fill: #38bdf8; }
+  </style>
+  <rect width="800" height="340" rx="10" fill="#0a0f0a" stroke="#14532d" stroke-width="2"/>
+  <rect width="800" height="34" rx="10" fill="#111827"/>
+  <circle cx="22" cy="17" r="6" fill="#ef4444"/>
+  <circle cx="42" cy="17" r="6" fill="#facc15"/>
+  <circle cx="62" cy="17" r="6" fill="#22c55e"/>
+  <text x="400" y="22" text-anchor="middle" fill="#6b7280" font-size="13">gowtham@github: ~</text>
+
+  <rect x="0" y="34" width="800" height="2" fill="#00ff41" opacity="0.08">
+    <animate attributeName="y" values="34;338" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <g font-size="16">
+    <text x="30" y="72" opacity="0"><tspan class="p">gowtham@github</tspan><tspan fill="#9ca3af">:~$ </tspan><tspan class="c">whoami</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.04;0.06;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+    <text x="30" y="98" class="o" opacity="0">Gowtham R
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.12;0.14;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+
+    <text x="30" y="134" opacity="0"><tspan class="p">gowtham@github</tspan><tspan fill="#9ca3af">:~$ </tspan><tspan class="c">cat role.txt</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.20;0.22;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+    <text x="30" y="160" class="o" opacity="0">AI/ML Engineer | Java Backend | Federated Learning
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.28;0.30;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+
+    <text x="30" y="196" opacity="0"><tspan class="p">gowtham@github</tspan><tspan fill="#9ca3af">:~$ </tspan><tspan class="c">cat status.txt</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36;0.38;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+    <text x="30" y="222" class="o" opacity="0">Final-year B.E. AIML | Open to SDE and AI/ML roles, internships
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.44;0.46;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+
+    <text x="30" y="258" opacity="0"><tspan class="p">gowtham@github</tspan><tspan fill="#9ca3af">:~$ </tspan><tspan class="c">cat contact.txt</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.52;0.54;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+    <text x="30" y="284" class="o" opacity="0">gowthammysonrgr@gmail.com
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.60;0.62;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+
+    <g opacity="0">
+      <text x="30" y="318"><tspan class="p">gowtham@github</tspan><tspan fill="#9ca3af">:~$ </tspan></text>
+      <rect x="205" y="304" width="10" height="18" fill="#00ff41">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.68;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
