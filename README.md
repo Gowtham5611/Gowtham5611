@@ -149,7 +149,7 @@
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<br/><br/><a href="https://github.com/Gowtham5611?tab=repositories"><img src="https://img.shields.io/badge/View_Code-00ff41?style=for-the-badge&labelColor=0a3d1f"/></a>
+<br/><br/><a href="[https://github.com/Gowtham5611?tab=repositories](https://github.com/Gowtham5611/Email-Compaign-Management-System)"><img src="https://img.shields.io/badge/View_Code-00ff41?style=for-the-badge&labelColor=0a3d1f"/></a>
 </td>
 <td width="50%" valign="top" align="center">
 <h3>🛒 Smart Price Aggregator</h3>
