@@ -1,1 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+  <title>Cricket animation</title>
+  <rect width="800" height="220" rx="12" fill="#0d1117"/>
+  <rect y="170" width="800" height="50" fill="#14532d"/>
+  <rect x="60" y="176" width="680" height="14" rx="3" fill="#a16207" opacity="0.7"/>
 
+  <!-- stumps -->
+  <g stroke="#e5e7eb" stroke-width="3" stroke-linecap="round">
+    <line x1="700" y1="140" x2="700" y2="182"/>
+    <line x1="708" y1="140" x2="708" y2="182"/>
+    <line x1="716" y1="140" x2="716" y2="182"/>
+  </g>
+  <line x1="700" y1="138" x2="708" y2="138" stroke="#facc15" stroke-width="3"/>
+  <line x1="708" y1="138" x2="716" y2="138" stroke="#facc15" stroke-width="3"/>
+
+  <!-- bowler -->
+  <g stroke="#38bdf8" stroke-width="4" stroke-linecap="round" fill="none">
+    <circle cx="100" cy="82" r="9" fill="#38bdf8"/>
+    <line x1="100" y1="92" x2="100" y2="140"/>
+    <line x1="100" y1="140" x2="88" y2="180"/>
+    <line x1="100" y1="140" x2="114" y2="180"/>
+    <g>
+      <line x1="100" y1="102" x2="100" y2="70"/>
+      <animateTransform attributeName="transform" type="rotate"
+        values="0 100 102;0 100 102;-360 100 102;-360 100 102"
+        keyTimes="0;0.05;0.15;1" dur="7s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- batter -->
+  <g stroke="#f472b6" stroke-width="4" stroke-linecap="round" fill="none">
+    <circle cx="655" cy="95" r="9" fill="#f472b6"/>
+    <line x1="655" y1="105" x2="655" y2="150"/>
+    <line x1="655" y1="150" x2="643" y2="180"/>
+    <line x1="655" y1="150" x2="667" y2="180"/>
+    <line x1="655" y1="118" x2="645" y2="128"/>
+    <!-- bat -->
+    <g>
+      <line x1="645" y1="128" x2="622" y2="168" stroke="#d97706" stroke-width="7"/>
+      <animateTransform attributeName="transform" type="rotate"
+        values="20 645 128;20 645 128;-80 645 128;-80 645 128;20 645 128;20 645 128"
+        keyTimes="0;0.34;0.42;0.65;0.75;1" dur="7s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- ball -->
+  <circle r="6" fill="#ef4444" stroke="#fecaca" stroke-width="1">
+    <animate attributeName="cx" values="110;110;400;640;780;780"
+      keyTimes="0;0.15;0.3;0.42;0.58;1" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;110;168;140;10;10"
+      keyTimes="0;0.15;0.3;0.42;0.58;1" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.15;0.58"
+      calcMode="discrete" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- SIX! -->
+  <text x="520" y="70" font-family="Verdana, sans-serif" font-size="44" font-weight="bold"
+        fill="#f59e0b" opacity="0">
+    SIX!
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.56;0.82;0.88"
+      dur="7s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="20" y="30" font-family="Verdana, sans-serif" font-size="14" fill="#9ca3af">
+    Code. Debug. Repeat. And watch the boundary.
+  </text>
+</svg>
