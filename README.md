@@ -7,6 +7,8 @@
 <br/>
 
 <a href="https://portfolio-beige-psi-e8yfm0scgi.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20VISIT%20MY%20PORTFOLIO-00ff41?style=for-the-badge&labelColor=0a3d1f" alt="Portfolio"/></a>
+&nbsp;
+<img src="https://img.shields.io/badge/%E2%97%8F%20OPEN%20TO%20WORK-00ff41?style=for-the-badge&labelColor=0a3d1f" alt="Open to work"/>
 
 <br/>
 
@@ -206,6 +208,27 @@ BMS College of Engineering, Bengaluru · 2023 – 2027 · <b>CGPA 8.2</b>
 
 <br/>
 
+<h2 align="center">🏆 Achievements &amp; Activities</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="33%" valign="top">
+<h3>🥷 CyberForge Hackathon</h3>
+<sub>Hiring hackathon by Mitigata &amp; HackCulture, Bengaluru. Built <b>Community Scam Map</b> with Team Gandadagudi.</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<h3>🎖️ IBM SkillsBuild</h3>
+<sub>Completed the 6-week AI Strategy &amp; Business Intelligence internship (Mar–Apr 2026).</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<h3>🙌 Volunteer</h3>
+<sub>UTSAV 2025 (annual college fest) and major events of the college NSS Club.</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
 <h2 align="center">📊 GitHub Stats</h2>
 
 <img height="170" src="https://streak-stats.demolab.com?user=Gowtham5611&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF"/>
@@ -248,7 +271,6 @@ BMS College of Engineering, Bengaluru · 2023 – 2027 · <b>CGPA 8.2</b>
 <a href="https://github.com/Gowtham5611"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
-<sub>Volunteer: UTSAV 2025 (college fest) · NSS Club major events</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:0a3d1f,100:000000&height=100&section=footer" width="100%"/>
 
